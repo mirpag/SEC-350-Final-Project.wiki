@@ -10,5 +10,7 @@ xUbuntu Configurations
 1. The hostname was set to `srv1-group12`.
 1. Chrome was downloaded.
 1. ADDS and DNS were downloaded through Server Manager. 
+1. The machine was promoted to DC. The domain `group12.local` was created. 
+1. DNS entries for every machine on the various network were added. 
 
 
