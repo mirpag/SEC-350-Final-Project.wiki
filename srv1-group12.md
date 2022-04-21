@@ -12,5 +12,7 @@
 1. ADDS and DNS were downloaded through Server Manager. 
 1. The machine was promoted to DC. The domain `group12.local` was created. 
 1. DNS entries for every machine on the various network were added. 
+1. Administrator account `miranda-adm` was added.
+1. Administrator account `john-adm` was added. 
 
 
