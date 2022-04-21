@@ -1,4 +1,4 @@
-xUbuntu Configurations
+# srv1 Configurations
 
 1. The network adapter was set to `SEC350-PRJ-MGMT-sec350-group12`.
 1. IPv4 settings were set to the following:
