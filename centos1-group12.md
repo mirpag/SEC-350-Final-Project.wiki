@@ -9,3 +9,4 @@
 1. The machine was added to the group12.local domain.
 1. The sudo user `miranda-adm` was added. 
 1. The sudo user `john-adm` was added. 
+1. The httpd package was downloaded.
