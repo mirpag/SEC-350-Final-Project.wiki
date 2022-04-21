@@ -6,3 +6,4 @@
 Configurations
 1. [xubuntu-group12](https://github.com/mirpag/SEC-350-Final-Project/wiki/xubuntu-config)
 1. [srv1-group12](https://github.com/mirpag/SEC-350-Final-Project/wiki/srv1-group12)
+1. [centos1-group12](https://github.com/mirpag/SEC-350-Final-Project/wiki/centos1-group12)
