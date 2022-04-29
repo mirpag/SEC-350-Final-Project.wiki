@@ -8,3 +8,4 @@
 1. [srv1-group12](https://github.com/mirpag/SEC-350-Final-Project/wiki/srv1-group12)
 1. [centos1-group12](https://github.com/mirpag/SEC-350-Final-Project/wiki/centos1-group12)
 1. [wks1-group12](https://github.com/mirpag/SEC-350-Final-Project/wiki/wks1-group12)
+1. [wks2-group12](https://github.com/mirpag/SEC-350-Final-Project/wiki/wks2-group12)
