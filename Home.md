@@ -1,5 +1,8 @@
 # Welcome to the SEC-350-Final-Project wiki!
 
+## Requirements
+[SEC350 Final Project Requirements](https://github.com/mirpag/SEC-350-Final-Project/wiki/requirements)
+
 ## Network Map 
 ![image](https://user-images.githubusercontent.com/70721251/164504884-6206f8a6-2549-4dad-86b9-9763ccee2838.png)
 
