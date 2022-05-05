@@ -1,5 +1,5 @@
 # Graylog
-_These notes were taken directly from https://github.com/mirpag/SEC-350-02/wiki/Lab2.2 and _
+_These notes were taken directly from https://github.com/mirpag/SEC-350-02/wiki/Lab2.2 and https://github.com/mirpag/SEC-350-02/wiki/syslog_
 
 
 These instructions were used to install graylog and its dependencies on log01:  [https://docs.graylog.org/docs/centos](https://docs.graylog.org/docs/centos)
