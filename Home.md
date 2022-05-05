@@ -4,7 +4,7 @@
 [SEC350 Final Project Requirements](https://github.com/mirpag/SEC-350-Final-Project/wiki/requirements)
 
 ## Network Map 
-![image](https://user-images.githubusercontent.com/70721251/166918683-b7e22bd7-0aaa-483a-951e-dbc537048b50.png)
+![image](https://user-images.githubusercontent.com/70721251/166984953-9b422f02-a09f-4ac3-9b9a-f4a637d3199d.png)
 
 ## Configurations
 1. [xubuntu-group12](https://github.com/mirpag/SEC-350-Final-Project/wiki/xubuntu-config)
@@ -21,3 +21,9 @@
 1. [Graylog](https://github.com/mirpag/SEC-350-Final-Project/wiki/Graylog)
 1. [Sysmon](https://github.com/mirpag/SEC-350-Final-Project/wiki/sysmon)
 1. [Zeek](https://github.com/mirpag/SEC-350-Final-Project/wiki/zeek)
+
+-----
+
+### Demonstration Videos
+1. [Network & System Overview](https://github.com/mirpag/SEC-350-Final-Project/wiki/Net_sys_overview_video)
+1. [Logging](https://github.com/mirpag/SEC-350-Final-Project/wiki/logging_videos)
