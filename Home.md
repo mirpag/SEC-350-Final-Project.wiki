@@ -14,7 +14,7 @@
 1. [wks2-group12](https://github.com/mirpag/SEC-350-Final-Project/wiki/wks2-group12)
 1. [ubuntu-big-group12](https://github.com/mirpag/SEC-350-Final-Project/wiki/ubuntu-big-group12)
 1. [ubuntu2-group12](https://github.com/mirpag/SEC-350-Final-Project/wiki/ubuntu2-group12)
-1. [vyos1-group12](https://github.com/mirpag/SEC-350-Final-Project/blob/main/vyos_config.txt)
+1. [vyos1-group12](https://github.com/mirpag/SEC-350-Final-Project/blob/main/vyos_config.txt.txt)
 
 -----
 
