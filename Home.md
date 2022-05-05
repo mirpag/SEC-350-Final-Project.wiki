@@ -24,6 +24,11 @@
 
 -----
 
+## Delegation of Work
+1. [Delegation Table](https://github.com/mirpag/SEC-350-Final-Project/wiki/delegation)
+
+-----
+
 ### Demonstration Videos
 1. [Network & System Overview](https://github.com/mirpag/SEC-350-Final-Project/wiki/Net_sys_overview_video)
 1. [Logging](https://github.com/mirpag/SEC-350-Final-Project/wiki/logging_videos)
