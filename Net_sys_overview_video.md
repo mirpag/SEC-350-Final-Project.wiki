@@ -1,0 +1,2 @@
+# Networking and System Overview
+The following video will review the segmentation of group 12's network, how the network is secured, DNS resolution, hostnames, and named users in the systems. It will also give a brief overview of the github, as well as who did what in the project. 
