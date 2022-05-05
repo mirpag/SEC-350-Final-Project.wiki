@@ -7,4 +7,4 @@
     1. Nameserver Addresses: [172.16.200.11]
 1. The hostname was changed to `ubuntu-big-group12`
 1. Sudo user `miranda-adm` was added.
-1. Sudo user `john-adm` was added. 
+1. Sudo user `jtiseo` was added. 
