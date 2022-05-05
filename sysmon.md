@@ -110,6 +110,14 @@ Make sure to hit the `I'm done!` button after entering your rules! Now, you can 
 
 ![image](https://user-images.githubusercontent.com/70721251/166975587-74d147c3-55e3-4f56-87f4-f35dfb31c70b.png)
 
+## Sysmon Dashboard
+To create a dashboard, go to the dashboard section in Graylog. Then, click the plus button on the left-hand side of the screen. Now, you can add different values to your dashboard!
+
+Here is how the sysmon dashboard turned out:
+
+![image](https://user-images.githubusercontent.com/70721251/167029409-14625ef5-b0b5-41bc-8f05-d229f2ea962c.png)
+
+
 ## References
 https://www.blumira.com/integration/poshim-automate-windows-log-collection/
 https://docs.graylog.org/docs/sidecar#step-by-step-guide
