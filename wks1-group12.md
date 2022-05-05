@@ -9,3 +9,5 @@
     1. DNS Servers: 172.16.150.2
 1. The hostname was set to `wks1-group12`.
 1. Chrome was updated.
+1. User `miranda-adm` was added. 
+1. User `john-adm` was added.
