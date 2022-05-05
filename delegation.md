@@ -1,6 +1,6 @@
 # Delegation Table
 
-The following table reviews the tasks and who worked on each task. 
+The following table reviews the tasks for the SEC350 final project and who worked on each task. 
 
 | Task                                                                | Who Worked on it |
 |---------------------------------------------------------------------|------------------|
