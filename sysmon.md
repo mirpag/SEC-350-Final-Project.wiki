@@ -115,8 +115,7 @@ To create a dashboard, go to the dashboard section in Graylog. Then, click the p
 
 Here is how the sysmon dashboard turned out:
 
-![image](https://user-images.githubusercontent.com/70721251/167029409-14625ef5-b0b5-41bc-8f05-d229f2ea962c.png)
-
+![image](https://user-images.githubusercontent.com/70721251/167029746-b50df471-42a4-462e-a25f-d3099a9557fe.png)
 
 ## References
 https://www.blumira.com/integration/poshim-automate-windows-log-collection/
