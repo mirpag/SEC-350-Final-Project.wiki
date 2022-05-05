@@ -12,11 +12,14 @@
 1. [centos1-group12](https://github.com/mirpag/SEC-350-Final-Project/wiki/centos1-group12)
 1. [wks1-group12](https://github.com/mirpag/SEC-350-Final-Project/wiki/wks1-group12)
 1. [wks2-group12](https://github.com/mirpag/SEC-350-Final-Project/wiki/wks2-group12)
+1. [ubuntu-big-group12](https://github.com/mirpag/SEC-350-Final-Project/wiki/ubuntu-big-group12)
+1. [ubuntu2-group12](https://github.com/mirpag/SEC-350-Final-Project/wiki/ubuntu2-group12)
+
 
 -----
 
 ## Logging
 
-1. [Splunk](https://github.com/mirpag/SEC-350-Final-Project/wiki/splunk)
+1. [Graylog](https://github.com/mirpag/SEC-350-Final-Project/wiki/Graylog)
 1. [Sysmon](https://github.com/mirpag/SEC-350-Final-Project/wiki/sysmon)
 1. [Zeek](https://github.com/mirpag/SEC-350-Final-Project/wiki/zeek)
