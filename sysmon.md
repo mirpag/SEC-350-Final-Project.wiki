@@ -89,7 +89,29 @@ Save this, and that's it! Graylog will now be receiving more verbose logs from S
 
 ![image](https://user-images.githubusercontent.com/70721251/166928948-cb5a9c63-a542-4340-9c69-4e27f868aae7.png)
 
+## Creating a Windows files Stream
+1. First, navigate to `System->indices. 
+1. Click the `Create index set button`
+1. Set the index name and description. You may have to also set the index prefix as well - I typically just name it the same as the title of my index. Save this. 
+
+![image](https://user-images.githubusercontent.com/70721251/166973891-e71f39da-6e23-43b8-80da-7a9560b68c8b.png)
+
+Navigate to `Streams` in Graylog. Click the `Create Stream` button. Add a title and description. Then, select the index set you made earlier. 
+
+![image](https://user-images.githubusercontent.com/70721251/166974269-73a48da1-7c47-4b36-8efc-54a4aaa3e775.png)
+
+Scroll down to your newly created stream. Click "Manage rules". Then, select the `Message ID` tab. Now, copy and paste the message ID for a file related sysmon log, and add the index. My logs were being pulled from the index `graylog_0`.
+
+Now we can add stream rules. I searched up Sysmon's event IDs and added any ID related to file deletion/creation/etc to the rules. Now there is no way a single log will have all of these event IDs. Make sure your messages match `at least one of the following rules` My rules looked like the following:
+
+![image](https://user-images.githubusercontent.com/70721251/166975055-163ad4ec-7144-4757-bd98-f3a10261e87f.png)
+
+Make sure to hit the `I'm done!` button after entering your rules! Now, you can test your stream against the windows logs!
+
+![image](https://user-images.githubusercontent.com/70721251/166975587-74d147c3-55e3-4f56-87f4-f35dfb31c70b.png)
+
 ## References
 https://www.blumira.com/integration/poshim-automate-windows-log-collection/
 https://docs.graylog.org/docs/sidecar#step-by-step-guide
 https://www.graylog.org/post/back-to-basics-enhance-windows-security-with-sysmon-and-graylog
+https://docs.microsoft.com/en-us/sysinternals/downloads/sysmon
