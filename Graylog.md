@@ -183,5 +183,12 @@ authpriv.* @172.16.50.5
 Restart rsyslog
 `systemctl restart rsyslog`
 
+## Authentication Dashboard
+To create a dashboard, go to the dashboard section in Graylog. Then, click the plus button on the left-hand side of the screen. Now, you can add different values to your dashboard!
+
+Here is how the authentication dashboard turned out:
+![image](https://user-images.githubusercontent.com/70721251/167029892-0fdf5e96-3621-4740-b8ff-b6769ab66d27.png)
+
+
 ## Difficulties
 We did have some difficulties getting Graylog up and running. Though the system said that Graylog was downloaded, when we tried to start the service it said that python3 was not available. In addition to this, mongodb was not downloaded. To fix this, `sudo apt update && sudo apt upgrade` was run on the ubuntu-big-group12 machine (our log management server). Then, the previous steps were run again. We had to ensure that all dependencies were up and running so we could actually get to Graylog on our management machine. 
