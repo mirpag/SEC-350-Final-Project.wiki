@@ -32,6 +32,8 @@ sudo systemctl enable elasticsearch.service
 sudo systemctl restart elasticsearch.service
 sudo systemctl --type=service --state=active | grep elasticsearch
 #If it doesn't work, restart. ES is very finicky.
+
+#Graylog
 wget https://packages.graylog2.org/repo/packages/graylog-4.2-repository_latest.deb
 sudo dpkg -i graylog-4.2-repository_latest.deb
 sudo apt-get update && sudo apt-get install graylog-server
