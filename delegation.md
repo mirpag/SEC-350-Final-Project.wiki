@@ -12,5 +12,5 @@ The following table reviews the tasks for the SEC350 final project and who worke
 | Sysmon/Windows Logs                                                 | Miranda          |
 | Authentication Logs                                                 | Miranda          |
 | HTTP Access Logs                                                    | Miranda          |
-| Documentation                                                       | Miranda/John     |
+| Documentation                                                       | Miranda          |
 | Videos                                                              | Miranda/John     |
