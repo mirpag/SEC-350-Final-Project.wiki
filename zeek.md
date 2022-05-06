@@ -67,3 +67,5 @@ zeekctl
 deploy
 status
 ```
+
+**Disable ufw it caused us like thiiiiiiiis much pain**
